@@ -1,0 +1,28 @@
+# 환경변수 / 비밀키
+.env
+.env.*
+!.env.example
+
+# 키움 일봉·종목 캐시
+data_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
